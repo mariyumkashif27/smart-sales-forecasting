@@ -1,0 +1,8 @@
+Insight
+1. Best model: Random Forest. Test WAPE 4.49% vs 5.19% for the baseline (13.4% less error).
+"2. Top store: Store 20 (avg weekly sales 2,107,677); weakest: Store 33 (259,862)."
+3. Strongest month on average: month 12; weakest: month 1.
+4. Holiday weeks average 7.8% higher sales than normal weeks.
+5. Largest test miss: week of 2012-07-06 (-6.7%).
+6. Overall bias on test: -0.90% (negative = under-predicts).
+"7. Highest forecast week ahead: 2012-12-21 (74,733,607 across all stores)."
